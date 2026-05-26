@@ -20,7 +20,7 @@ export default function Home() {
       <nav style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 20px', borderBottom: '1px solid #0a3d5c', flexWrap: 'wrap', gap: '12px' }}>
         <div style={{ color: '#00d4ff', fontSize: '1rem', fontWeight: 'bold', letterSpacing: '2px' }}>⚡ AI IMMORTALITY</div>
         <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
-          {[['Features', '#features'], ['Timeline', '/timeline'], ['Chat', '/chat'],, ['Emotions', '/emotions']].map(([label, href]) => (
+          {[['Features', '#features'], ['Timeline', '/timeline'], ['Chat', '/chat'], ['Emotions', '/emotions']].map(([label, href]) => (
             <a key={label} href={href} style={{ color: '#4a7a9b', cursor: 'pointer', fontSize: '0.85rem', letterSpacing: '1px', textDecoration: 'none' }}>{label}</a>
           ))}
         </div>
